@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log
+.git
+.github
+.gitignore
+.env
+coverage
+Dockerfile
+.dockerignore
+docker-compose.yml
+prometheus.yml
+deploy.yml
+*.md
